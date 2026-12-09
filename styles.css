@@ -179,3 +179,29 @@ table.man{border-collapse:collapse;width:100%;font-size:12px;min-width:1100px}
 .b.unv{background:#eef1f4;color:#4a5560;border-color:#dde2e7}
 .b.sl{background:#fff3c4;color:#6a4f00;border-color:#e6d389}
 .man-cmp{overflow-x:auto;border:1px solid #ead9c4;border-radius:8px;margin:8px 0 14px;background:#fff}
+
+.closed{background:#f1faf5;border-bottom:1px solid var(--line);border-top:4px solid var(--top);padding:14px 16px 16px}
+.cl-h{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:12px}
+.cl-tag{display:inline-block;background:var(--top);color:#fff;font-weight:750;font-size:18px;letter-spacing:.2px;padding:5px 12px;border-radius:7px}
+.cl-sub{font-size:12.5px;color:var(--mute)}
+.cl-grid{display:grid;grid-template-columns:260px 1.3fr 1fr 1.3fr;gap:16px;align-items:start}
+.cl-photo img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px;display:block;background:#dde1e6;border:1px solid #cfe6d8}
+.cl-main h2{margin:0 0 8px;font-size:19px}
+.cl-facts{margin:0;display:grid;gap:6px}
+.cl-facts div{display:grid;grid-template-columns:92px 1fr;gap:8px;font-size:13px}
+.cl-facts dt{color:var(--mute);font-size:12px;padding-top:1px}
+.cl-facts dd{margin:0;color:#2b323b}
+.cl-links{margin:8px 0 0;font-size:12.5px}
+.cl-col{background:#fff;border:1px solid #cfe6d8;border-radius:8px;padding:10px 12px}
+.cl-col h3{margin:0 0 6px;font-size:14px}
+.cl-col p,.cl-col li{font-size:12.5px;color:#2b323b;line-height:1.5;margin:0 0 5px}
+.cl-col ul{margin:0;padding-left:18px}
+.cl-inv{color:var(--mute)!important;font-size:12px!important}
+@media (max-width:1100px){.cl-grid{grid-template-columns:220px 1fr 1fr}.cl-col:last-child{grid-column:2 / -1}}
+@media (max-width:700px){.cl-grid{grid-template-columns:1fr}.cl-col:last-child{grid-column:auto}.cl-photo img{max-width:420px}}
+
+.b.bought{background:#0f9d58;color:#fff;border-color:#0b7d46;font-weight:700}
+.b.closedb{background:#eef1f4;color:#4a5560;border-color:#d5dae0}
+.card.bought{border-color:#0f9d58;box-shadow:0 0 0 2px rgba(15,157,88,.25)}
+.el tr.closed-row td{color:#6b7480}
+.el tr.closed-row td.c-car b{color:#4a5560}

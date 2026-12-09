@@ -9,37 +9,45 @@
   {
    "vin": "4T1BF3EK5BU744557",
    "risk": "Dealer sale at Elite Motors, the same lot as the Mazda5; confirm the price ($9,777 on the listing page vs $10,297 on the inventory list)",
-   "inspect": "PPI with OBD scan; title in seller name; seller must supply a smog certificate"
+   "inspect": "PPI with OBD scan; title in seller name; seller must supply a smog certificate",
+   "status": "Closed - not pursued",
+   "status_note": "Passed over: sits too low to the ground"
   },
   {
    "vin": "JHMGE8H5XBC001378",
    "risk": "Private sale, 15-year-old 5-speed automatic",
-   "inspect": "PPI; transmission fluid condition and shift quality; A/C output; smog certificate from seller"
+   "inspect": "PPI; transmission fluid condition and shift quality; A/C output; smog certificate from seller",
+   "status": "Closed - not pursued"
   },
   {
    "vin": "2T1BR32E27C787039",
    "risk": "Age over mileage: 19 years old with 67k, so rubber, hoses and seals matter more than miles",
-   "inspect": "PPI; hoses, belts, mounts, tire date codes, battery; look for oil seepage"
+   "inspect": "PPI; hoses, belts, mounts, tire date codes, battery; look for oil seepage",
+   "status": "Closed - not pursued"
   },
   {
    "vin": "JHMGE8H67CC033411",
    "risk": "130k on a 5-speed automatic with lifetime-fill habits",
-   "inspect": "PPI; transmission fluid and shifts; suspension bushings; A/C"
+   "inspect": "PPI; transmission fluid and shifts; suspension bushings; A/C",
+   "status": "Closed - not pursued"
   },
   {
    "vin": "2HGFB2F51DH519581",
    "risk": "131k miles; normal wear items due",
-   "inspect": "PPI; brakes, suspension, A/C; ask for oil-change records"
+   "inspect": "PPI; brakes, suspension, A/C; ask for oil-change records",
+   "status": "Closed - not pursued"
   },
   {
    "vin": "2T3BF4DV2AW049069",
    "risk": "4WD system at 121k: more parts to wear than the FWD cars",
-   "inspect": "PPI; rear coupling and transfer fluid; listen for clunks over bumps; CV boots"
+   "inspect": "PPI; rear coupling and transfer fluid; listen for clunks over bumps; CV boots",
+   "status": "Closed - not pursued"
   },
   {
    "vin": "1HGCM56707A197258",
    "risk": "19-year-old Honda 5-speed automatic",
-   "inspect": "PPI; cold start for timing-chain rattle; transmission fluid and shifts; power-steering leaks"
+   "inspect": "PPI; cold start for timing-chain rattle; transmission fluid and shifts; power-steering leaks",
+   "status": "Closed - not pursued"
   }
  ],
  "elite_note": "None of the LA-region cars beat the current elite shortlist on score. The long drive from Fremont costs the maximum drive-time penalty, and the local 100-mile cars still lead on the numbers.",
@@ -490,7 +498,8 @@
    "locNote": "Dealer in Hayward: pinned at city center, exact address not on file",
    "color": "Blue",
    "otd": 8328,
-   "trip": null
+   "trip": null,
+   "outcome": "Purchased"
   },
   {
    "rank": 10,
